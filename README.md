@@ -1,4 +1,4 @@
-👋 I'm Brandon. I used to build physical products at Doris Dev, and now I build digital ones at NASA.
+👋 I'm Brandon. I used to build physical products at [Doris Dev](https://dorisdev.com/), and now I build digital ones at NASA.
 
 🎓 MSCS at CU Boulder, graduating June 2027
 
