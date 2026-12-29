@@ -1,4 +1,4 @@
-👋 SWE at NASA and MSCS at CU Boulder
+👋 I'm Brandon, SWE Intern at NASA and MSCS at CU Boulder
 
 🛠️ Previously spent over six years building consumer products
 
